@@ -1,0 +1,135 @@
+{
+  "config": {
+    "flow_title": "米家极客版变量管理",
+    "step": {
+      "user": {
+        "title": "登录小米账号",
+        "description": "填写小米账号（小米 ID、手机号或邮箱）与密码登录。",
+        "data": {
+          "username": "小米账号（小米 ID / 手机号 / 邮箱）",
+          "password": "小米账号密码"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新登录小米账号",
+        "description": "集成「{name}」的小米账号登录已失效，请重新登录。",
+        "data": {
+          "username": "小米账号（小米 ID / 手机号 / 邮箱）",
+          "password": "小米账号密码"
+        }
+      },
+      "captcha": {
+        "title": "输入图形验证码",
+        "description": "请按图片填写图形验证码。\n\n{captcha_image}",
+        "data": {
+          "captcha": "图形验证码",
+          "refresh_captcha": "刷新图形验证码"
+        }
+      },
+      "verify": {
+        "title": "二次验证",
+        "description": "{verify_hint}\n\n{captcha_image}",
+        "data": {
+          "code": "验证码",
+          "captcha": "图形验证码",
+          "refresh_captcha": "刷新图形验证码",
+          "resend": "重新发送验证码"
+        }
+      },
+      "hub": {
+        "title": "选择中枢网关",
+        "description": "已找到 {count} 台支持极客版的中枢网关，请选择要接入的网关。",
+        "data": {
+          "hub_dids": "中枢网关"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接中枢网关，请检查网关网络。",
+      "handshake_failed": "握手被拒，请等待 2~3 分钟后再试。",
+      "invalid_auth": "小米账号登录失败，请重新登录。",
+      "need_captcha": "请填写图形验证码。",
+      "invalid_captcha": "图形验证码错误或已失效。",
+      "invalid_code": "验证码错误或已失效。",
+      "verify_send_failed": "发送验证码失败，请重试。",
+      "invalid_host": "选中的中枢网关未上报局域网 IP，请确认网关在线后重试。",
+      "invalid_hub": "请选择中枢网关。",
+      "no_hub_selected": "请至少选择一个中枢网关。",
+      "no_hub_found": "该账号下没有找到支持极客版的中枢网关。",
+      "cloud_error": "无法访问米家云端，请检查网络后重试。",
+      "unknown": "未知错误，请查看日志。"
+    },
+    "abort": {
+      "already_configured": "该小米账号已经添加过了，请在现有条目的「配置 → 选项」中管理中枢网关。",
+      "reauth_successful": "重新登录成功，集成正在重新载入。",
+      "reconfigure_in_options": "请在「配置 → 选项」中重新登录。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "米家极客版变量管理",
+        "description": "当前小米账号：{account}",
+        "menu_options": {
+          "hubs": "管理接入的中枢网关",
+          "relogin": "重新登录小米账号"
+        }
+      },
+      "hubs": {
+        "title": "管理接入的中枢网关",
+        "description": "当前账号：{account}。已找到 {count} 台支持极客版的中枢网关，请选择要接入的网关。",
+        "data": {
+          "hub_dids": "中枢网关"
+        }
+      },
+      "relogin": {
+        "title": "重新登录小米账号",
+        "description": "填写小米账号（小米 ID、手机号或邮箱）与密码登录。",
+        "data": {
+          "username": "小米账号（小米 ID / 手机号 / 邮箱）",
+          "password": "小米账号密码"
+        }
+      },
+      "captcha": {
+        "title": "输入图形验证码",
+        "description": "请按图片填写图形验证码。\n\n{captcha_image}",
+        "data": {
+          "captcha": "图形验证码",
+          "refresh_captcha": "刷新图形验证码"
+        }
+      },
+      "verify": {
+        "title": "二次验证",
+        "description": "{verify_hint}\n\n{captcha_image}",
+        "data": {
+          "code": "验证码",
+          "captcha": "图形验证码",
+          "refresh_captcha": "刷新图形验证码",
+          "resend": "重新发送验证码"
+        }
+      },
+      "hub": {
+        "title": "选择中枢网关",
+        "description": "已找到 {count} 台支持极客版的中枢网关，请选择要接入的网关。",
+        "data": {
+          "hub_dids": "中枢网关"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接中枢网关，请检查网关网络。",
+      "handshake_failed": "握手被拒，请等待 2~3 分钟后再试。",
+      "invalid_auth": "小米账号登录失败，请重新登录。",
+      "need_captcha": "请填写图形验证码。",
+      "invalid_captcha": "图形验证码错误或已失效。",
+      "invalid_code": "验证码错误或已失效。",
+      "verify_send_failed": "发送验证码失败，请重试。",
+      "invalid_host": "选中的中枢网关未上报局域网 IP，请确认网关在线后重试。",
+      "invalid_hub": "请选择中枢网关。",
+      "no_hub_selected": "请至少选择一个中枢网关。",
+      "no_hub_found": "该账号下没有找到支持极客版的中枢网关。",
+      "cloud_error": "无法访问米家云端，请检查网络后重试。",
+      "unknown": "未知错误，请查看日志。"
+    }
+  }
+}

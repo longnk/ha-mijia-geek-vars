@@ -1,0 +1,118 @@
+get_variable:
+  name: 查询变量值
+  description: 按变量显示名或内部 ID 读取米家极客版变量的当前值。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars
+    name:
+      name: 变量名
+      description: 变量名或变量ID
+      required: true
+      example: 客厅温度
+      selector:
+        text:
+    scope:
+      name: 作用域
+      description: 可选。global 或 规则ID；省略时自动查找。
+      example: global
+      selector:
+        text:
+
+set_variable:
+  name: 设置变量值
+  description: 修改米家极客版变量的值。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars
+    name:
+      name: 变量名
+      description: 变量名或变量ID
+      required: true
+      example: 回家模式
+      selector:
+        text:
+    value:
+      name: 新值
+      description: 设置新变量值
+      required: true
+      example: "1"
+      selector:
+        text:
+    scope:
+      name: 作用域
+      description: 可选。global 或 规则ID；省略时自动查找。
+      selector:
+        text:
+
+list_variables:
+  name: 列出变量
+  description: 列出极客版变量。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars
+    scope:
+      name: 作用域
+      description: 可选。global 或 规则ID；省略时列出全部作用域。
+      selector:
+        text:
+
+list_automations:
+  name: 列出自动化
+  description: 列出极客版自动化规则。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars
+    name:
+      name: 自动化名称
+      description: 可选。按名称过滤，支持包含匹配。
+      selector:
+        text:
+    scope:
+      name: 作用域
+      description: 可选。按规则ID过滤。
+      selector:
+        text:
+
+get_status:
+  name: 查询连接状态
+  description: 查看极客版长连接状态。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars
+
+refresh_passcode:
+  name: 刷新登录码
+  description: 立即向小米云端领取一个新的极客版 6 位登录码，同步更新「登录码」实体。
+  fields:
+    device_id:
+      name: 网关设备
+      description: 可选。只配置了单个网关时可忽略。
+      required: false
+      selector:
+        device:
+          integration: mijia_geek_vars

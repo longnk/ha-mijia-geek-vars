@@ -1,0 +1,11 @@
+{
+  "domain": "mijia_geek_vars",
+  "name": "米家极客版变量管理",
+  "codeowners": ["@longnk"],
+  "config_flow": true,
+  "documentation": "https://github.com/longnk/ha-mijia-geek-vars",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/longnk/ha-mijia-geek-vars/issues",
+  "requirements": [],
+  "version": "1.5.18"
+}
